@@ -311,6 +311,27 @@ return array (
       'make' => false,
       'singleton' => true,
     ),
+    'SettingsFieldsRegistryHelper' => 
+    array (
+      'name' => 'SettingsFieldsRegistryHelper',
+      'abstract' => 'VisualComposer\\Helpers\\Settings\\FieldsRegistry',
+      'make' => false,
+      'singleton' => true,
+    ),
+    'SettingsSectionsRegistryHelper' => 
+    array (
+      'name' => 'SettingsSectionsRegistryHelper',
+      'abstract' => 'VisualComposer\\Helpers\\Settings\\SectionsRegistry',
+      'make' => false,
+      'singleton' => true,
+    ),
+    'SettingsTabsRegistryHelper' => 
+    array (
+      'name' => 'SettingsTabsRegistryHelper',
+      'abstract' => 'VisualComposer\\Helpers\\Settings\\TabsRegistry',
+      'make' => false,
+      'singleton' => true,
+    ),
     'AccessCurrentUserHelper' => 
     array (
       'name' => 'AccessCurrentUserHelper',
@@ -336,27 +357,6 @@ return array (
     array (
       'name' => 'AccessUserCapabilitiesHelper',
       'abstract' => 'VisualComposer\\Helpers\\Access\\UserCapabilities',
-      'make' => false,
-      'singleton' => true,
-    ),
-    'SettingsFieldsRegistryHelper' => 
-    array (
-      'name' => 'SettingsFieldsRegistryHelper',
-      'abstract' => 'VisualComposer\\Helpers\\Settings\\FieldsRegistry',
-      'make' => false,
-      'singleton' => true,
-    ),
-    'SettingsSectionsRegistryHelper' => 
-    array (
-      'name' => 'SettingsSectionsRegistryHelper',
-      'abstract' => 'VisualComposer\\Helpers\\Settings\\SectionsRegistry',
-      'make' => false,
-      'singleton' => true,
-    ),
-    'SettingsTabsRegistryHelper' => 
-    array (
-      'name' => 'SettingsTabsRegistryHelper',
-      'abstract' => 'VisualComposer\\Helpers\\Settings\\TabsRegistry',
       'make' => false,
       'singleton' => true,
     ),
@@ -440,6 +440,13 @@ return array (
   ),
   'modules' => 
   array (
+    'UpdatesUpdatesController' => 
+    array (
+      'name' => 'UpdatesUpdatesController',
+      'abstract' => 'VisualComposer\\Modules\\Updates\\UpdatesController',
+      'make' => true,
+      'singleton' => true,
+    ),
     'SettingsCustomPostTypesController' => 
     array (
       'name' => 'SettingsCustomPostTypesController',
@@ -587,433 +594,6 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'HubDownloadController' => 
-    array (
-      'name' => 'HubDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\DownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubJsonActionsController' => 
-    array (
-      'name' => 'HubJsonActionsController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\JsonActionsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubUpdateController' => 
-    array (
-      'name' => 'HubUpdateController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\UpdateController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubPagesHub' => 
-    array (
-      'name' => 'HubPagesHub',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\Hub',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubPagesPremiumTeasers' => 
-    array (
-      'name' => 'HubPagesPremiumTeasers',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\PremiumTeasers',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubPagesUpdateBePage' => 
-    array (
-      'name' => 'HubPagesUpdateBePage',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\UpdateBePage',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubPagesUpdateFePage' => 
-    array (
-      'name' => 'HubPagesUpdateFePage',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\UpdateFePage',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubAssetsAssetDownloadController' => 
-    array (
-      'name' => 'HubAssetsAssetDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Assets\\AssetDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubElementsElementDownloadController' => 
-    array (
-      'name' => 'HubElementsElementDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\ElementDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubElementsElements' => 
-    array (
-      'name' => 'HubElementsElements',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\Elements',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubElementsElementsUpdater' => 
-    array (
-      'name' => 'HubElementsElementsUpdater',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\ElementsUpdater',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubElementsTeasersTeasersController' => 
-    array (
-      'name' => 'HubElementsTeasersTeasersController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\Teasers\\TeasersController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubElementsTeasersTeasersDownloadController' => 
-    array (
-      'name' => 'HubElementsTeasersTeasersDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\Teasers\\TeasersDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubStockMediaStockMediaDownloadController' => 
-    array (
-      'name' => 'HubStockMediaStockMediaDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\StockMedia\\StockMediaDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubTemplatesTemplateDownloadController' => 
-    array (
-      'name' => 'HubTemplatesTemplateDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\TemplateDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubTemplatesTemplatesUpdater' => 
-    array (
-      'name' => 'HubTemplatesTemplatesUpdater',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\TemplatesUpdater',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubTemplatesTeasersTeasersController' => 
-    array (
-      'name' => 'HubTemplatesTeasersTeasersController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\Teasers\\TeasersController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubTemplatesTeasersTeasersDownloadController' => 
-    array (
-      'name' => 'HubTemplatesTeasersTeasersDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\Teasers\\TeasersDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubGroupsCategoriesCategories' => 
-    array (
-      'name' => 'HubGroupsCategoriesCategories',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\Categories',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubGroupsCategoriesCategoriesUpdater' => 
-    array (
-      'name' => 'HubGroupsCategoriesCategoriesUpdater',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\CategoriesUpdater',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubGroupsCategoriesGroups' => 
-    array (
-      'name' => 'HubGroupsCategoriesGroups',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\Groups',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubGroupsCategoriesGroupsUpdater' => 
-    array (
-      'name' => 'HubGroupsCategoriesGroupsUpdater',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\GroupsUpdater',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubActionsPostUpdateAction' => 
-    array (
-      'name' => 'HubActionsPostUpdateAction',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Actions\\PostUpdateAction',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubAddonsAddonDownloadController' => 
-    array (
-      'name' => 'HubAddonsAddonDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\AddonDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubAddonsAddons' => 
-    array (
-      'name' => 'HubAddonsAddons',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\Addons',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubAddonsAddonsUpdater' => 
-    array (
-      'name' => 'HubAddonsAddonsUpdater',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\AddonsUpdater',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubAddonsTeasersTeasersController' => 
-    array (
-      'name' => 'HubAddonsTeasersTeasersController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\Teasers\\TeasersController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'HubAddonsTeasersTeasersDownloadController' => 
-    array (
-      'name' => 'HubAddonsTeasersTeasersDownloadController',
-      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\Teasers\\TeasersDownloadController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsDashboardController' => 
-    array (
-      'name' => 'VendorsDashboardController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\DashboardController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsController' => 
-    array (
-      'name' => 'VendorsPluginsController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\PluginsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsWordPressController' => 
-    array (
-      'name' => 'VendorsWordPressController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\WordPressController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsAdvancedCustomFieldsController' => 
-    array (
-      'name' => 'VendorsPluginsAdvancedCustomFieldsController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\AdvancedCustomFieldsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsAjaxSearchProController' => 
-    array (
-      'name' => 'VendorsPluginsAjaxSearchProController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\AjaxSearchProController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsEasyTableOfContent' => 
-    array (
-      'name' => 'VendorsPluginsEasyTableOfContent',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\EasyTableOfContent',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsElementorController' => 
-    array (
-      'name' => 'VendorsPluginsElementorController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\ElementorController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsEssentialGridController' => 
-    array (
-      'name' => 'VendorsPluginsEssentialGridController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\EssentialGridController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsGravityFormsController' => 
-    array (
-      'name' => 'VendorsPluginsGravityFormsController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\GravityFormsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsJetPackController' => 
-    array (
-      'name' => 'VendorsPluginsJetPackController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\JetPackController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsMetaSliderController' => 
-    array (
-      'name' => 'VendorsPluginsMetaSliderController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\MetaSliderController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsNextGenController' => 
-    array (
-      'name' => 'VendorsPluginsNextGenController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\NextGenController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsNinjaFormsController' => 
-    array (
-      'name' => 'VendorsPluginsNinjaFormsController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\NinjaFormsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsOneClickDemoImportController' => 
-    array (
-      'name' => 'VendorsPluginsOneClickDemoImportController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\OneClickDemoImportController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsRevSliderController' => 
-    array (
-      'name' => 'VendorsPluginsRevSliderController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\RevSliderController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWooCommerceController' => 
-    array (
-      'name' => 'VendorsPluginsWooCommerceController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWooCommerceMultivendorMarketplaceController' => 
-    array (
-      'name' => 'VendorsPluginsWooCommerceMultivendorMarketplaceController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceMultivendorMarketplaceController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWooCommerceSquareController' => 
-    array (
-      'name' => 'VendorsPluginsWooCommerceSquareController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceSquareController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWooCommerceStripeController' => 
-    array (
-      'name' => 'VendorsPluginsWooCommerceStripeController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceStripeController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWpFormsController' => 
-    array (
-      'name' => 'VendorsPluginsWpFormsController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WpFormsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWpJobsManagerController' => 
-    array (
-      'name' => 'VendorsPluginsWpJobsManagerController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WpJobsManagerController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsWpmlController' => 
-    array (
-      'name' => 'VendorsPluginsWpmlController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WpmlController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsPluginsYoastController' => 
-    array (
-      'name' => 'VendorsPluginsYoastController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\YoastController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsThemesGeneratePressController' => 
-    array (
-      'name' => 'VendorsThemesGeneratePressController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\GeneratePressController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsThemesStorefrontController' => 
-    array (
-      'name' => 'VendorsThemesStorefrontController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\StorefrontController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsThemesTwentySeventeenController' => 
-    array (
-      'name' => 'VendorsThemesTwentySeventeenController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\TwentySeventeenController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsThemesTwentyTwentyOneController' => 
-    array (
-      'name' => 'VendorsThemesTwentyTwentyOneController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\TwentyTwentyOneController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsThemesWeaverXtremeController' => 
-    array (
-      'name' => 'VendorsThemesWeaverXtremeController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\WeaverXtremeController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsGutenbergAttributeController' => 
-    array (
-      'name' => 'VendorsGutenbergAttributeController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Gutenberg\\AttributeController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsGutenbergDisableController' => 
-    array (
-      'name' => 'VendorsGutenbergDisableController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Gutenberg\\DisableController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'VendorsGutenbergSettingsController' => 
-    array (
-      'name' => 'VendorsGutenbergSettingsController',
-      'abstract' => 'VisualComposer\\Modules\\Vendors\\Gutenberg\\SettingsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'InternationalizationLocale' => 
-    array (
-      'name' => 'InternationalizationLocale',
-      'abstract' => 'VisualComposer\\Modules\\Internationalization\\Locale',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'UtmUtm' => 
-    array (
-      'name' => 'UtmUtm',
-      'abstract' => 'VisualComposer\\Modules\\Utm\\Utm',
-      'make' => true,
-      'singleton' => true,
-    ),
     'EditorsEnvController' => 
     array (
       'name' => 'EditorsEnvController',
@@ -1025,6 +605,34 @@ return array (
     array (
       'name' => 'EditorsMediaSizesController',
       'abstract' => 'VisualComposer\\Modules\\Editors\\MediaSizesController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsDataAjaxController' => 
+    array (
+      'name' => 'EditorsDataAjaxController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\Controller',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsDataAjaxPostDataController' => 
+    array (
+      'name' => 'EditorsDataAjaxPostDataController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\PostDataController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsDataAjaxPostFieldsController' => 
+    array (
+      'name' => 'EditorsDataAjaxPostFieldsController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\PostFieldsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsDataAjaxRevisionController' => 
+    array (
+      'name' => 'EditorsDataAjaxRevisionController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\RevisionController',
       'make' => true,
       'singleton' => true,
     ),
@@ -1168,69 +776,6 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'EditorsElementsController' => 
-    array (
-      'name' => 'EditorsElementsController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Elements\\Controller',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsDataAjaxController' => 
-    array (
-      'name' => 'EditorsDataAjaxController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\Controller',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsDataAjaxPostDataController' => 
-    array (
-      'name' => 'EditorsDataAjaxPostDataController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\PostDataController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsDataAjaxPostFieldsController' => 
-    array (
-      'name' => 'EditorsDataAjaxPostFieldsController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\PostFieldsController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsDataAjaxRevisionController' => 
-    array (
-      'name' => 'EditorsDataAjaxRevisionController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\DataAjax\\RevisionController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsBackendSaveSetEditorController' => 
-    array (
-      'name' => 'EditorsBackendSaveSetEditorController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Backend\\SaveSetEditorController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsTemplatesController' => 
-    array (
-      'name' => 'EditorsTemplatesController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Templates\\Controller',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsTemplatesPostType' => 
-    array (
-      'name' => 'EditorsTemplatesPostType',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Templates\\PostType',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'EditorsPopupsPremiumPromoController' => 
-    array (
-      'name' => 'EditorsPopupsPremiumPromoController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Popups\\PremiumPromoController',
-      'make' => true,
-      'singleton' => true,
-    ),
     'EditorsAttributesWpEditor' => 
     array (
       'name' => 'EditorsAttributesWpEditor',
@@ -1238,10 +783,10 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'EditorsAttributesPageDesignOptionsController' => 
+    'EditorsAttributesAutoCompleteController' => 
     array (
-      'name' => 'EditorsAttributesPageDesignOptionsController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Attributes\\PageDesignOptions\\Controller',
+      'name' => 'EditorsAttributesAutoCompleteController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Attributes\\AutoComplete\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1266,13 +811,6 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'EditorsAttributesAutoCompleteController' => 
-    array (
-      'name' => 'EditorsAttributesAutoCompleteController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\Attributes\\AutoComplete\\Controller',
-      'make' => true,
-      'singleton' => true,
-    ),
     'EditorsAttributesIconPickerController' => 
     array (
       'name' => 'EditorsAttributesIconPickerController',
@@ -1284,6 +822,13 @@ return array (
     array (
       'name' => 'EditorsAttributesAjaxFormController',
       'abstract' => 'VisualComposer\\Modules\\Editors\\Attributes\\AjaxForm\\Controller',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsAttributesPageDesignOptionsController' => 
+    array (
+      'name' => 'EditorsAttributesPageDesignOptionsController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Attributes\\PageDesignOptions\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1315,10 +860,31 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
+    'EditorsInitialHelpersController' => 
+    array (
+      'name' => 'EditorsInitialHelpersController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\InitialHelpers\\Controller',
+      'make' => true,
+      'singleton' => true,
+    ),
     'EditorsNotificationsController' => 
     array (
       'name' => 'EditorsNotificationsController',
       'abstract' => 'VisualComposer\\Modules\\Editors\\Notifications\\Controller',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsBackendSaveSetEditorController' => 
+    array (
+      'name' => 'EditorsBackendSaveSetEditorController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Backend\\SaveSetEditorController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'EditorsElementsController' => 
+    array (
+      'name' => 'EditorsElementsController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Elements\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1357,171 +923,73 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'EditorsInitialHelpersController' => 
+    'EditorsTemplatesController' => 
     array (
-      'name' => 'EditorsInitialHelpersController',
-      'abstract' => 'VisualComposer\\Modules\\Editors\\InitialHelpers\\Controller',
+      'name' => 'EditorsTemplatesController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Templates\\Controller',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseActivationRedirectController' => 
+    'EditorsTemplatesPostType' => 
     array (
-      'name' => 'LicenseActivationRedirectController',
-      'abstract' => 'VisualComposer\\Modules\\License\\ActivationRedirectController',
+      'name' => 'EditorsTemplatesPostType',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Templates\\PostType',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseDeactivationController' => 
+    'EditorsPopupsPremiumPromoController' => 
     array (
-      'name' => 'LicenseDeactivationController',
-      'abstract' => 'VisualComposer\\Modules\\License\\DeactivationController',
+      'name' => 'EditorsPopupsPremiumPromoController',
+      'abstract' => 'VisualComposer\\Modules\\Editors\\Popups\\PremiumPromoController',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseEditorVariablesController' => 
+    'AutoloadAddonsAutoload' => 
     array (
-      'name' => 'LicenseEditorVariablesController',
-      'abstract' => 'VisualComposer\\Modules\\License\\EditorVariablesController',
+      'name' => 'AutoloadAddonsAutoload',
+      'abstract' => 'VisualComposer\\Modules\\Autoload\\AddonsAutoload',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseErrorReportingController' => 
+    'AutoloadElementsAutoload' => 
     array (
-      'name' => 'LicenseErrorReportingController',
-      'abstract' => 'VisualComposer\\Modules\\License\\ErrorReportingController',
+      'name' => 'AutoloadElementsAutoload',
+      'abstract' => 'VisualComposer\\Modules\\Autoload\\ElementsAutoload',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseFeedbackController' => 
+    'SystemTextDomainController' => 
     array (
-      'name' => 'LicenseFeedbackController',
-      'abstract' => 'VisualComposer\\Modules\\License\\FeedbackController',
+      'name' => 'SystemTextDomainController',
+      'abstract' => 'VisualComposer\\Modules\\System\\TextDomain\\Controller',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseLicenseController' => 
+    'SystemCacheCacheController' => 
     array (
-      'name' => 'LicenseLicenseController',
-      'abstract' => 'VisualComposer\\Modules\\License\\LicenseController',
+      'name' => 'SystemCacheCacheController',
+      'abstract' => 'VisualComposer\\Modules\\System\\Cache\\CacheController',
       'make' => true,
       'singleton' => true,
     ),
-    'LicenseUpdateVariablesController' => 
+    'SystemActivationController' => 
     array (
-      'name' => 'LicenseUpdateVariablesController',
-      'abstract' => 'VisualComposer\\Modules\\License\\UpdateVariablesController',
+      'name' => 'SystemActivationController',
+      'abstract' => 'VisualComposer\\Modules\\System\\Activation\\Controller',
       'make' => true,
       'singleton' => true,
     ),
-    'LicensePagesGettingStarted' => 
+    'SystemAjaxAdminController' => 
     array (
-      'name' => 'LicensePagesGettingStarted',
-      'abstract' => 'VisualComposer\\Modules\\License\\Pages\\GettingStarted',
+      'name' => 'SystemAjaxAdminController',
+      'abstract' => 'VisualComposer\\Modules\\System\\Ajax\\AdminController',
       'make' => true,
       'singleton' => true,
     ),
-    'LicensePagesGoPremium' => 
+    'SystemAjaxController' => 
     array (
-      'name' => 'LicensePagesGoPremium',
-      'abstract' => 'VisualComposer\\Modules\\License\\Pages\\GoPremium',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'LicensePagesLicenseStatus' => 
-    array (
-      'name' => 'LicensePagesLicenseStatus',
-      'abstract' => 'VisualComposer\\Modules\\License\\Pages\\LicenseStatus',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsAssetBundleCompressionController' => 
-    array (
-      'name' => 'AssetsAssetBundleCompressionController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\AssetBundleCompressionController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsAssetBundleController' => 
-    array (
-      'name' => 'AssetsAssetBundleController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\AssetBundleController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsAssetResetController' => 
-    array (
-      'name' => 'AssetsAssetResetController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\AssetResetController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsDataController' => 
-    array (
-      'name' => 'AssetsDataController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\DataController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsEnqueueController' => 
-    array (
-      'name' => 'AssetsEnqueueController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\EnqueueController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsFileController' => 
-    array (
-      'name' => 'AssetsFileController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\FileController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsJsDataController' => 
-    array (
-      'name' => 'AssetsJsDataController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\JsDataController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsJsEnqueueController' => 
-    array (
-      'name' => 'AssetsJsEnqueueController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\JsEnqueueController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsPreviewDataController' => 
-    array (
-      'name' => 'AssetsPreviewDataController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewDataController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsPreviewEnqueueController' => 
-    array (
-      'name' => 'AssetsPreviewEnqueueController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewEnqueueController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsPreviewJsDataController' => 
-    array (
-      'name' => 'AssetsPreviewJsDataController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewJsDataController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsPreviewJsEnqueueController' => 
-    array (
-      'name' => 'AssetsPreviewJsEnqueueController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewJsEnqueueController',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'AssetsSharedController' => 
-    array (
-      'name' => 'AssetsSharedController',
-      'abstract' => 'VisualComposer\\Modules\\Assets\\SharedController',
+      'name' => 'SystemAjaxController',
+      'abstract' => 'VisualComposer\\Modules\\System\\Ajax\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1546,10 +1014,17 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'ElementsEncodedShortcodeController' => 
+    'ElementsAssetShortcodeController' => 
     array (
-      'name' => 'ElementsEncodedShortcodeController',
-      'abstract' => 'VisualComposer\\Modules\\Elements\\EncodedShortcode\\Controller',
+      'name' => 'ElementsAssetShortcodeController',
+      'abstract' => 'VisualComposer\\Modules\\Elements\\AssetShortcode\\Controller',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'ElementsAjaxImageControllerController' => 
+    array (
+      'name' => 'ElementsAjaxImageControllerController',
+      'abstract' => 'VisualComposer\\Modules\\Elements\\AjaxImageController\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1560,10 +1035,10 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'ElementsGlobalVariablesController' => 
+    'ElementsEncodedShortcodeController' => 
     array (
-      'name' => 'ElementsGlobalVariablesController',
-      'abstract' => 'VisualComposer\\Modules\\Elements\\GlobalVariables\\Controller',
+      'name' => 'ElementsEncodedShortcodeController',
+      'abstract' => 'VisualComposer\\Modules\\Elements\\EncodedShortcode\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1581,17 +1056,10 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'ElementsAssetShortcodeController' => 
+    'ElementsGlobalVariablesController' => 
     array (
-      'name' => 'ElementsAssetShortcodeController',
-      'abstract' => 'VisualComposer\\Modules\\Elements\\AssetShortcode\\Controller',
-      'make' => true,
-      'singleton' => true,
-    ),
-    'ElementsAjaxImageControllerController' => 
-    array (
-      'name' => 'ElementsAjaxImageControllerController',
-      'abstract' => 'VisualComposer\\Modules\\Elements\\AjaxImageController\\Controller',
+      'name' => 'ElementsGlobalVariablesController',
+      'abstract' => 'VisualComposer\\Modules\\Elements\\GlobalVariables\\Controller',
       'make' => true,
       'singleton' => true,
     ),
@@ -1707,6 +1175,76 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
+    'LicenseActivationRedirectController' => 
+    array (
+      'name' => 'LicenseActivationRedirectController',
+      'abstract' => 'VisualComposer\\Modules\\License\\ActivationRedirectController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicenseDeactivationController' => 
+    array (
+      'name' => 'LicenseDeactivationController',
+      'abstract' => 'VisualComposer\\Modules\\License\\DeactivationController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicenseEditorVariablesController' => 
+    array (
+      'name' => 'LicenseEditorVariablesController',
+      'abstract' => 'VisualComposer\\Modules\\License\\EditorVariablesController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicenseErrorReportingController' => 
+    array (
+      'name' => 'LicenseErrorReportingController',
+      'abstract' => 'VisualComposer\\Modules\\License\\ErrorReportingController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicenseFeedbackController' => 
+    array (
+      'name' => 'LicenseFeedbackController',
+      'abstract' => 'VisualComposer\\Modules\\License\\FeedbackController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicenseLicenseController' => 
+    array (
+      'name' => 'LicenseLicenseController',
+      'abstract' => 'VisualComposer\\Modules\\License\\LicenseController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicenseUpdateVariablesController' => 
+    array (
+      'name' => 'LicenseUpdateVariablesController',
+      'abstract' => 'VisualComposer\\Modules\\License\\UpdateVariablesController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicensePagesGettingStarted' => 
+    array (
+      'name' => 'LicensePagesGettingStarted',
+      'abstract' => 'VisualComposer\\Modules\\License\\Pages\\GettingStarted',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicensePagesGoPremium' => 
+    array (
+      'name' => 'LicensePagesGoPremium',
+      'abstract' => 'VisualComposer\\Modules\\License\\Pages\\GoPremium',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'LicensePagesLicenseStatus' => 
+    array (
+      'name' => 'LicensePagesLicenseStatus',
+      'abstract' => 'VisualComposer\\Modules\\License\\Pages\\LicenseStatus',
+      'make' => true,
+      'singleton' => true,
+    ),
     'ImportImportController' => 
     array (
       'name' => 'ImportImportController',
@@ -1714,59 +1252,423 @@ return array (
       'make' => true,
       'singleton' => true,
     ),
-    'SystemCacheCacheController' => 
+    'VendorsDashboardController' => 
     array (
-      'name' => 'SystemCacheCacheController',
-      'abstract' => 'VisualComposer\\Modules\\System\\Cache\\CacheController',
+      'name' => 'VendorsDashboardController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\DashboardController',
       'make' => true,
       'singleton' => true,
     ),
-    'SystemAjaxAdminController' => 
+    'VendorsPluginsController' => 
     array (
-      'name' => 'SystemAjaxAdminController',
-      'abstract' => 'VisualComposer\\Modules\\System\\Ajax\\AdminController',
+      'name' => 'VendorsPluginsController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\PluginsController',
       'make' => true,
       'singleton' => true,
     ),
-    'SystemAjaxController' => 
+    'VendorsWordPressController' => 
     array (
-      'name' => 'SystemAjaxController',
-      'abstract' => 'VisualComposer\\Modules\\System\\Ajax\\Controller',
+      'name' => 'VendorsWordPressController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\WordPressController',
       'make' => true,
       'singleton' => true,
     ),
-    'SystemActivationController' => 
+    'VendorsThemesGeneratePressController' => 
     array (
-      'name' => 'SystemActivationController',
-      'abstract' => 'VisualComposer\\Modules\\System\\Activation\\Controller',
+      'name' => 'VendorsThemesGeneratePressController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\GeneratePressController',
       'make' => true,
       'singleton' => true,
     ),
-    'SystemTextDomainController' => 
+    'VendorsThemesStorefrontController' => 
     array (
-      'name' => 'SystemTextDomainController',
-      'abstract' => 'VisualComposer\\Modules\\System\\TextDomain\\Controller',
+      'name' => 'VendorsThemesStorefrontController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\StorefrontController',
       'make' => true,
       'singleton' => true,
     ),
-    'UpdatesUpdatesController' => 
+    'VendorsThemesTwentySeventeenController' => 
     array (
-      'name' => 'UpdatesUpdatesController',
-      'abstract' => 'VisualComposer\\Modules\\Updates\\UpdatesController',
+      'name' => 'VendorsThemesTwentySeventeenController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\TwentySeventeenController',
       'make' => true,
       'singleton' => true,
     ),
-    'AutoloadAddonsAutoload' => 
+    'VendorsThemesTwentyTwentyOneController' => 
     array (
-      'name' => 'AutoloadAddonsAutoload',
-      'abstract' => 'VisualComposer\\Modules\\Autoload\\AddonsAutoload',
+      'name' => 'VendorsThemesTwentyTwentyOneController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\TwentyTwentyOneController',
       'make' => true,
       'singleton' => true,
     ),
-    'AutoloadElementsAutoload' => 
+    'VendorsThemesWeaverXtremeController' => 
     array (
-      'name' => 'AutoloadElementsAutoload',
-      'abstract' => 'VisualComposer\\Modules\\Autoload\\ElementsAutoload',
+      'name' => 'VendorsThemesWeaverXtremeController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Themes\\WeaverXtremeController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsGutenbergAttributeController' => 
+    array (
+      'name' => 'VendorsGutenbergAttributeController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Gutenberg\\AttributeController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsGutenbergDisableController' => 
+    array (
+      'name' => 'VendorsGutenbergDisableController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Gutenberg\\DisableController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsGutenbergSettingsController' => 
+    array (
+      'name' => 'VendorsGutenbergSettingsController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Gutenberg\\SettingsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsAdvancedCustomFieldsController' => 
+    array (
+      'name' => 'VendorsPluginsAdvancedCustomFieldsController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\AdvancedCustomFieldsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsAjaxSearchProController' => 
+    array (
+      'name' => 'VendorsPluginsAjaxSearchProController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\AjaxSearchProController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsEasyTableOfContent' => 
+    array (
+      'name' => 'VendorsPluginsEasyTableOfContent',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\EasyTableOfContent',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsElementorController' => 
+    array (
+      'name' => 'VendorsPluginsElementorController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\ElementorController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsEssentialGridController' => 
+    array (
+      'name' => 'VendorsPluginsEssentialGridController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\EssentialGridController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsGravityFormsController' => 
+    array (
+      'name' => 'VendorsPluginsGravityFormsController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\GravityFormsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsJetPackController' => 
+    array (
+      'name' => 'VendorsPluginsJetPackController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\JetPackController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsMetaSliderController' => 
+    array (
+      'name' => 'VendorsPluginsMetaSliderController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\MetaSliderController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsNextGenController' => 
+    array (
+      'name' => 'VendorsPluginsNextGenController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\NextGenController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsNinjaFormsController' => 
+    array (
+      'name' => 'VendorsPluginsNinjaFormsController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\NinjaFormsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsOneClickDemoImportController' => 
+    array (
+      'name' => 'VendorsPluginsOneClickDemoImportController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\OneClickDemoImportController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsRevSliderController' => 
+    array (
+      'name' => 'VendorsPluginsRevSliderController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\RevSliderController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWooCommerceController' => 
+    array (
+      'name' => 'VendorsPluginsWooCommerceController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWooCommerceMultivendorMarketplaceController' => 
+    array (
+      'name' => 'VendorsPluginsWooCommerceMultivendorMarketplaceController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceMultivendorMarketplaceController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWooCommerceSquareController' => 
+    array (
+      'name' => 'VendorsPluginsWooCommerceSquareController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceSquareController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWooCommerceStripeController' => 
+    array (
+      'name' => 'VendorsPluginsWooCommerceStripeController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WooCommerceStripeController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWpFormsController' => 
+    array (
+      'name' => 'VendorsPluginsWpFormsController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WpFormsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWpJobsManagerController' => 
+    array (
+      'name' => 'VendorsPluginsWpJobsManagerController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WpJobsManagerController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsWpmlController' => 
+    array (
+      'name' => 'VendorsPluginsWpmlController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\WpmlController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'VendorsPluginsYoastController' => 
+    array (
+      'name' => 'VendorsPluginsYoastController',
+      'abstract' => 'VisualComposer\\Modules\\Vendors\\Plugins\\YoastController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'InternationalizationLocale' => 
+    array (
+      'name' => 'InternationalizationLocale',
+      'abstract' => 'VisualComposer\\Modules\\Internationalization\\Locale',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubDownloadController' => 
+    array (
+      'name' => 'HubDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\DownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubJsonActionsController' => 
+    array (
+      'name' => 'HubJsonActionsController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\JsonActionsController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubUpdateController' => 
+    array (
+      'name' => 'HubUpdateController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\UpdateController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubPagesHub' => 
+    array (
+      'name' => 'HubPagesHub',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\Hub',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubPagesPremiumTeasers' => 
+    array (
+      'name' => 'HubPagesPremiumTeasers',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\PremiumTeasers',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubPagesUpdateBePage' => 
+    array (
+      'name' => 'HubPagesUpdateBePage',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\UpdateBePage',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubPagesUpdateFePage' => 
+    array (
+      'name' => 'HubPagesUpdateFePage',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Pages\\UpdateFePage',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubAddonsAddonDownloadController' => 
+    array (
+      'name' => 'HubAddonsAddonDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\AddonDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubAddonsAddons' => 
+    array (
+      'name' => 'HubAddonsAddons',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\Addons',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubAddonsAddonsUpdater' => 
+    array (
+      'name' => 'HubAddonsAddonsUpdater',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\AddonsUpdater',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubAddonsTeasersTeasersController' => 
+    array (
+      'name' => 'HubAddonsTeasersTeasersController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\Teasers\\TeasersController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubAddonsTeasersTeasersDownloadController' => 
+    array (
+      'name' => 'HubAddonsTeasersTeasersDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Addons\\Teasers\\TeasersDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubElementsElementDownloadController' => 
+    array (
+      'name' => 'HubElementsElementDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\ElementDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubElementsElements' => 
+    array (
+      'name' => 'HubElementsElements',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\Elements',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubElementsElementsUpdater' => 
+    array (
+      'name' => 'HubElementsElementsUpdater',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\ElementsUpdater',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubElementsTeasersTeasersController' => 
+    array (
+      'name' => 'HubElementsTeasersTeasersController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\Teasers\\TeasersController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubElementsTeasersTeasersDownloadController' => 
+    array (
+      'name' => 'HubElementsTeasersTeasersDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Elements\\Teasers\\TeasersDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubGroupsCategoriesCategories' => 
+    array (
+      'name' => 'HubGroupsCategoriesCategories',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\Categories',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubGroupsCategoriesCategoriesUpdater' => 
+    array (
+      'name' => 'HubGroupsCategoriesCategoriesUpdater',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\CategoriesUpdater',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubGroupsCategoriesGroups' => 
+    array (
+      'name' => 'HubGroupsCategoriesGroups',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\Groups',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubGroupsCategoriesGroupsUpdater' => 
+    array (
+      'name' => 'HubGroupsCategoriesGroupsUpdater',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\GroupsCategories\\GroupsUpdater',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubStockMediaStockMediaDownloadController' => 
+    array (
+      'name' => 'HubStockMediaStockMediaDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\StockMedia\\StockMediaDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubAssetsAssetDownloadController' => 
+    array (
+      'name' => 'HubAssetsAssetDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Assets\\AssetDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubTemplatesTemplateDownloadController' => 
+    array (
+      'name' => 'HubTemplatesTemplateDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\TemplateDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubTemplatesTemplatesUpdater' => 
+    array (
+      'name' => 'HubTemplatesTemplatesUpdater',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\TemplatesUpdater',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubTemplatesTeasersTeasersController' => 
+    array (
+      'name' => 'HubTemplatesTeasersTeasersController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\Teasers\\TeasersController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubTemplatesTeasersTeasersDownloadController' => 
+    array (
+      'name' => 'HubTemplatesTeasersTeasersDownloadController',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Templates\\Teasers\\TeasersDownloadController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'HubActionsPostUpdateAction' => 
+    array (
+      'name' => 'HubActionsPostUpdateAction',
+      'abstract' => 'VisualComposer\\Modules\\Hub\\Actions\\PostUpdateAction',
       'make' => true,
       'singleton' => true,
     ),
@@ -1774,6 +1676,104 @@ return array (
     array (
       'name' => 'ApiFactory',
       'abstract' => 'VisualComposer\\Modules\\Api\\Factory',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsAssetBundleCompressionController' => 
+    array (
+      'name' => 'AssetsAssetBundleCompressionController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\AssetBundleCompressionController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsAssetBundleController' => 
+    array (
+      'name' => 'AssetsAssetBundleController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\AssetBundleController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsAssetResetController' => 
+    array (
+      'name' => 'AssetsAssetResetController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\AssetResetController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsDataController' => 
+    array (
+      'name' => 'AssetsDataController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\DataController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsEnqueueController' => 
+    array (
+      'name' => 'AssetsEnqueueController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\EnqueueController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsFileController' => 
+    array (
+      'name' => 'AssetsFileController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\FileController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsJsDataController' => 
+    array (
+      'name' => 'AssetsJsDataController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\JsDataController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsJsEnqueueController' => 
+    array (
+      'name' => 'AssetsJsEnqueueController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\JsEnqueueController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsPreviewDataController' => 
+    array (
+      'name' => 'AssetsPreviewDataController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewDataController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsPreviewEnqueueController' => 
+    array (
+      'name' => 'AssetsPreviewEnqueueController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewEnqueueController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsPreviewJsDataController' => 
+    array (
+      'name' => 'AssetsPreviewJsDataController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewJsDataController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsPreviewJsEnqueueController' => 
+    array (
+      'name' => 'AssetsPreviewJsEnqueueController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\PreviewJsEnqueueController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'AssetsSharedController' => 
+    array (
+      'name' => 'AssetsSharedController',
+      'abstract' => 'VisualComposer\\Modules\\Assets\\SharedController',
+      'make' => true,
+      'singleton' => true,
+    ),
+    'UtmUtm' => 
+    array (
+      'name' => 'UtmUtm',
+      'abstract' => 'VisualComposer\\Modules\\Utm\\Utm',
       'make' => true,
       'singleton' => true,
     ),
